@@ -1,0 +1,8 @@
+Catholic Cross References
+https://github.com/jesuslovestyler/Catholic-Cross-References
+commit aa1b6abe97048795866e48b486ee162668fd1181
+Files: haydock-references.json, cross-references.json (unmodified). Licence: Unlicense (public domain).
+
+Copenhagen Alliance versification mappings (vul.json -> data/versification_vul.json)
+https://github.com/Copenhagen-Alliance/versification-specification
+commit 519af776ab65d89a51e37f750779250f940459ef

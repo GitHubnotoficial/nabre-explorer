@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use NABRE Explorer, please cite it as below."
+title: "NABRE Explorer: an open cross-reference network for the complete 73-book Catholic canon"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+doi: 10.5281/zenodo.24096475
+repository-code: "https://github.com/GitHubnotoficial/nabre-explorer"
+authors:
+  - family-names: Romero Alviarez
+    given-names: Isaac Gerardo Daniel
+    orcid: "https://orcid.org/0009-0005-3790-0373"
+keywords:
+  - Bible cross-references
+  - Catholic canon
+  - deuterocanonical books
+  - versification
+  - TF-IDF
+  - Haydock
+  - Douay-Rheims
+  - digital humanities
+  - NABRE
+abstract: >-
+  Open, interactive, machine-readable cross-reference network for the complete
+  73-book Catholic canon on the NABRE text: 535,240 links in three layers —
+  516,483 from OpenBible.info (CC-BY 4.0), 15,926 from Haydock's Catholic Bible
+  and the Douay-Rheims (public domain, via Catholic Cross References), both
+  converted to NABRE verse numbering with the Copenhagen Alliance mappings and
+  checked by a verse-shift test, and 2,831 computed deuterocanonical links
+  produced by published code and evaluated against the Haydock layer.
+  Includes a single-file web explorer, a GPU network view, a pure-text
+  word-count rule and a verifier that reproduces every published figure.
+  The Bible text is not distributed.
